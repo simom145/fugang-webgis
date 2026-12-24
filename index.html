@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>即將抵達，富岡｜鐵道藝術生活節地圖</title>
+<link rel="stylesheet" href="leaflet.css">
+<link rel="stylesheet" href="style.css?v=7">
+<script defer src="leaflet.js"></script>
+<script defer src="data.js?v=7"></script>
+<script defer src="photos.js?v=7"></script>
+<script defer src="map.js?v=7"></script>
+</head>
+<body>
+<header class="mast"><a class="brand" href="./" aria-label="富岡鐵道藝術生活節地圖首頁"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect x="1" y="1" width="34" height="34" rx="11" fill="currentColor"/><g fill="none" stroke="#fff8e5" stroke-width="1.65" stroke-linecap="round"><rect x="11" y="8" width="14" height="17" rx="4"/><path d="M11 17h14M18 9v8M14 25l-2 3m10-3 2 3M14 21h.5m7 0h.5"/></g></svg><span>富岡散策</span></a><div class="mast-right"><span>桃園 · 楊梅</span><button id="sources" type="button">資料來源</button></div></header>
+<main>
+<section class="hero" aria-labelledby="heading">
+<div class="hero-main"><p class="edition">2026 富岡鐵道藝術生活節</p><h1 id="heading">即將抵達<span>，</span>富岡</h1><p class="tagline">從富岡火車站出發，沿著鐵道走進展場與老街，也能查看楊梅仙草花節會場。</p></div>
+<div class="event-date"><span>活動期間</span><strong>12.05 <i>—</i> 12.20</strong><small>2026 年 · 富岡站前及周邊街區</small></div>
+</section>
+<section class="explorer" aria-label="富岡互動導覽">
+<div class="map-pane">
+<div id="map" aria-label="富岡街區互動地圖"></div>
+<div class="map-top"><div class="map-caption"><b>富岡街區</b><span>FUGANG, TAOYUAN</span></div><div class="map-tools"><button type="button" id="satellite" aria-pressed="false">衛星</button><button type="button" id="measure" aria-pressed="false">多點測距</button><button type="button" id="layers" aria-pressed="false">圖層</button></div></div>
+<fieldset id="layer-panel" hidden><legend>底圖圖層</legend><label><input type="checkbox" value="road" checked> 道路</label><label><input type="checkbox" value="rail" checked> 鐵道</label><label><input type="checkbox" value="green" checked> 綠地與水域</label><label><input type="checkbox" value="building" checked> 建築</label></fieldset>
+<button id="home" type="button" title="回到全圖">全圖</button>
+<p id="basemap-status" role="status" hidden></p>
+<div id="measurement" hidden><span><strong id="measurement-length" role="status"></strong><small>依選取順序相連 · 直線距離</small></span><button type="button" id="undo-measure">撤銷</button><button type="button" id="clear-measure">清除</button></div>
+<div id="route" hidden><span><strong id="route-length"></strong><small>自富岡站出發 · 路網估算</small></span><button type="button" id="clear-route">清除</button></div>
+</div>
+<aside class="places-pane" aria-label="地點清單">
+<div class="place-head"><div><h2>探索富岡</h2><p id="count" aria-live="polite"></p></div><button type="button" id="export" title="下載展點 GeoJSON">GeoJSON</button></div>
+<label class="search"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15 15 5 5" stroke="currentColor" stroke-width="2"/></svg><input id="search" type="search" placeholder="搜尋展點或街名" aria-label="搜尋展點或街名"></label>
+<div id="filters" class="filters" aria-label="展點類別"></div>
+<div id="detail" class="detail" hidden></div>
+<div id="list" class="spot-list"></div>
+</aside>
+</section>
+<footer class="site-footer"><span>富岡鐵道藝術生活節導覽</span><span>活動資訊依主辦方公告 · 站前活動標記為區域示意</span></footer>
+</main>
+<dialog id="gallery" aria-labelledby="gallery-title"><form method="dialog"><h2 id="gallery-title"></h2><button type="submit">關閉相簿</button></form><div id="gallery-photos" class="gallery-photos"></div></dialog>
+<dialog id="about" aria-labelledby="about-title">
+<form method="dialog"><h2 id="about-title">資料來源</h2><button type="submit" aria-label="關閉">關閉</button></form>
+<ul><li><a href="https://culture.tycg.gov.tw/News_Content.aspx?n=11099&amp;s=1998982" target="_blank" rel="noopener">桃園市政府文化局｜活動日期、會場與市集</a></li><li><a href="https://www.tyart-tour.tycg.gov.tw/activity/stamp/fktd" target="_blank" rel="noopener">藝遊桃園｜展場與集章地點</a></li><li><a href="https://www.taiwan.net.tw/m1.aspx?id=A12-00383&amp;sNo=0001107" target="_blank" rel="noopener">交通部觀光署｜富岡老街與呂家聲洋樓</a></li><li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors｜底圖與步行路網</a></li></ul>
+<p>步行線以 OpenStreetMap 道路推估，距離與時間僅供參考。活動期間的交通管制、臨時出入口及人流請以現場公告為準。本站為自行製作的導覽作品。</p>
+</dialog>
+</body></html>
